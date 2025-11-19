@@ -1,0 +1,725 @@
+{
+  "users": [
+    {
+      "id": "a6eb",
+      "name": "sawad",
+      "email": "sawadympes@gmail.com",
+      "password": "123",
+      "active": false
+    },
+    {
+      "id": "654b",
+      "name": "Faiza",
+      "email": "Faiza@gmail.com",
+      "password": "faiza123",
+      "cart": [
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        },
+        {
+          "id": "1",
+          "name": "Tesla Model S",
+          "brand": "Tesla",
+          "price": 95000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80"
+        },
+        {
+          "id": "3",
+          "name": "Audi A6",
+          "brand": "Audi",
+          "price": 63000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg"
+        }
+      ],
+      "wishlist": [],
+      "active": false
+    },
+    {
+      "id": "5fab",
+      "name": "finan",
+      "email": "finan@gmail.com",
+      "password": "finan123",
+      "cart": [
+        {
+          "id": "1",
+          "name": "Tesla Model S",
+          "brand": "Tesla",
+          "price": 95000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80"
+        },
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        },
+        {
+          "id": "3",
+          "name": "Audi A6",
+          "brand": "Audi",
+          "price": 63000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg"
+        }
+      ],
+      "wishlist": [
+        {
+          "id": "3",
+          "name": "Audi A6",
+          "brand": "Audi",
+          "price": 63000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg"
+        },
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        },
+        {
+          "id": "1",
+          "name": "Tesla Model S",
+          "brand": "Tesla",
+          "price": 95000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "e0e9",
+      "name": "Sawad",
+      "email": "sawadymepes2024@gmail.com",
+      "password": "sawad123",
+      "cart": [
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        },
+        {
+          "id": "15",
+          "name": "Rolls-Royce Ghost",
+          "brand": "Rolls-Royce",
+          "price": 310000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://pictures.dealer.com/p/paulmillerrollsroyce/1779/9f8f8568314f62523197a081128c5cbbx.jpg?impolicy=resize&w=568"
+        },
+        {
+          "id": "3",
+          "name": "Audi A6",
+          "brand": "Audi",
+          "price": 63000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg"
+        },
+        {
+          "id": "4",
+          "name": "Mercedes Benz C-Class",
+          "brand": "Mercedes",
+          "price": 68000,
+          "fuel": "Diesel",
+          "transmission": "Automatic",
+          "image": "https://sureshdrives.com/blog/wp-content/uploads/2024/12/c300-mercedes-w206-1.jpg"
+        },
+        {
+          "id": "1",
+          "name": "Tesla Model S",
+          "brand": "Tesla",
+          "price": 95000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80"
+        }
+      ],
+      "wishlist": [
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        },
+        {
+          "id": "1",
+          "name": "Tesla Model S",
+          "brand": "Tesla",
+          "price": 95000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80"
+        },
+        {
+          "id": "3",
+          "name": "Audi A6",
+          "brand": "Audi",
+          "price": 63000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg"
+        },
+        {
+          "id": "4",
+          "name": "Mercedes Benz C-Class",
+          "brand": "Mercedes",
+          "price": 68000,
+          "fuel": "Diesel",
+          "transmission": "Automatic",
+          "image": "https://sureshdrives.com/blog/wp-content/uploads/2024/12/c300-mercedes-w206-1.jpg"
+        },
+        {
+          "id": "22",
+          "name": "Rivian R1T",
+          "brand": "Rivian",
+          "price": 78000,
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzFjqSa2ZpqYIqfkPAu7qVQiPQLIMLXlGp_w&s"
+        },
+        {
+          "id": "23",
+          "name": "Range Rover Sport",
+          "brand": "Land Rover",
+          "price": 120000,
+          "fuel": "Diesel",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/122451/range-rover-sport-exterior-right-front-three-quarter-44.avif?isig=0&q=80"
+        },
+        {
+          "id": "24",
+          "name": "Jeep Wrangler Rubicon",
+          "brand": "Jeep",
+          "price": 62000,
+          "fuel": "Diesel",
+          "transmission": "Manual",
+          "image": "https://media.ed.edmunds-media.com/jeep/wrangler/2025/oem/2025_jeep_wrangler_convertible-suv_rubicon-x_fq_oem_1_1600.jpg"
+        },
+        {
+          "id": "18",
+          "name": "Honda Civic Type R",
+          "brand": "Honda",
+          "price": 48000,
+          "fuel": "Petrol",
+          "transmission": "Manual",
+          "image": "https://cimg1.ibsrv.net/ibimg/hgm/1920x1080-1/100/609/2017-honda-civic-sdn_100609665.jpg"
+        },
+        {
+          "id": "17",
+          "name": "Mazda MX-5 Miata",
+          "brand": "Mazda",
+          "price": 33000,
+          "fuel": "Petrol",
+          "transmission": "Manual",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6bsu_ymy_Wu-Tnv8Qk39aAU0PSVIRR3TlAg&s"
+        },
+        {
+          "id": "13",
+          "name": "Jaguar F-Type R",
+          "brand": "Jaguar",
+          "price": 125000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://www.carandbike.com/_next/image?url=https%3A%2F%2Fimages.carandbike.com%2Fcar-images%2Flarge%2Fjaguar%2Ff-type%2Fjaguar-f-type.jpg%3Fv%3D18&w=1600&q=75"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "c57c",
+      "name": "Shahana",
+      "email": "shahana@gmail.com",
+      "password": "shahana123",
+      "cart": [
+        {
+          "id": "7",
+          "name": "Porsche 911 Turbo S",
+          "brand": "Porsche",
+          "price": 190000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5JN4okH37ZqEsjFG-Sx6Cazlisl8XlDS3KQ&s",
+          "quantity": 6
+        }
+      ],
+      "wishlist": [
+        {
+          "id": "1",
+          "name": "Tesla Model S ",
+          "brand": "Tesla ",
+          "price": "95000",
+          "fuel": "Electric",
+          "transmission": "Automatic",
+          "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80",
+          "fuelType": "Electric"
+        }
+      ],
+      "bookings": [
+        {
+          "id": 1762864468160,
+          "carId": "2",
+          "carName": "BMW M4",
+          "price": 72000,
+          "advance": "21600.00",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80",
+          "customer": {
+            "name": "Shahana",
+            "email": "shahan",
+            "phone": "123",
+            "address": "scs",
+            "city": "as",
+            "state": "kanknd",
+            "zip": "d"
+          },
+          "payment": {
+            "cardNumber": "sdskdn",
+            "expiry": "mdknfi"
+          },
+          "status": "Completed",
+          "date": "2025-11-11T12:34:28.160Z"
+        },
+        {
+          "id": 1762865063233,
+          "carId": "3",
+          "carName": "Audi A6",
+          "price": 63000,
+          "advance": "18900.00",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg",
+          "customer": {
+            "name": "sawad",
+            "email": "sawadymepes2024@gmail.com",
+            "phone": "1234567890",
+            "address": "Kalambalath (h)",
+            "city": "univercity of calicut",
+            "state": "kerla",
+            "zip": "123456",
+            "cardNumber": "1234567857474747",
+            "expiry": "32/22",
+            "cvv": "112"
+          },
+          "payment": {
+            "cardNumber": "**** **** **** 4747",
+            "expiry": "32/22"
+          },
+          "status": "Cancelled",
+          "date": "2025-11-11T12:44:23.233Z"
+        },
+        {
+          "id": 1763182890026,
+          "carId": "7",
+          "carName": "Porsche 911 Turbo S",
+          "price": 190000,
+          "advance": "57000.00",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5JN4okH37ZqEsjFG-Sx6Cazlisl8XlDS3KQ&s",
+          "customer": {
+            "name": "Shahana",
+            "email": "shahana@gmail.com",
+            "phone": "1234567890",
+            "address": "shahana pattambi(h)",
+            "city": "univercity of calicut",
+            "state": "kerla",
+            "zip": "123456",
+            "cardNumber": "1234567890122323",
+            "expiry": "12/12",
+            "cvv": "123"
+          },
+          "payment": {
+            "cardNumber": "**** **** **** 2323",
+            "expiry": "12/12"
+          },
+          "status": "Completed",
+          "date": "2025-11-15T05:01:30.026Z"
+        },
+        {
+          "id": 1763206236472,
+          "carId": "6",
+          "carName": "Ferrari F8 Tributo",
+          "price": 240000,
+          "advance": "72000.00",
+          "image": "https://www.charles-pozzi.fr/wp-content/uploads/cp_images//1701126000/photo/1479/1/2223_2.jpg",
+          "customer": {
+            "name": "Shahana",
+            "email": "shahana@gmail.com",
+            "phone": "0123456789",
+            "address": "shahana pattambi(h)",
+            "city": "univercity of calicut",
+            "state": "kerla",
+            "zip": "123456",
+            "cardNumber": "1123456789012345",
+            "expiry": "11/23",
+            "cvv": "123"
+          },
+          "payment": {
+            "cardNumber": "**** **** **** 2345",
+            "expiry": "11/23"
+          },
+          "status": "Confirmed",
+          "date": "2025-11-15T11:30:36.472Z"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "1be0",
+      "name": "Suhail",
+      "email": "suhail@gmail.com",
+      "password": "suhail123",
+      "cart": [],
+      "wishlist": [],
+      "active": true
+    },
+    {
+      "id": "ba81",
+      "name": "Sawad",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "cart": [
+        {
+          "id": "0793",
+          "name": "Maruthi",
+          "brand": "Suzuki",
+          "price": "100000$",
+          "image": "https://kalyanimotorsadmin.kalyanimotors.com/storage/model_image/WjEuN55sbF_1717150947.jpg"
+        },
+        {
+          "id": "2",
+          "name": "BMW M4",
+          "brand": "BMW",
+          "price": 72000,
+          "fuel": "Petrol",
+          "transmission": "Automatic",
+          "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80"
+        }
+      ],
+      "wishlist": [],
+      "active": false,
+      "bookings": [
+        {
+          "id": 1762925307633,
+          "carId": "3",
+          "carName": "Audi A6",
+          "price": 63000,
+          "advance": "18900.00",
+          "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg",
+          "customer": {
+            "name": "Fahmiya",
+            "email": "sawadymepes2024@gmail.com",
+            "phone": "1234567890",
+            "address": "Kalambalath (h)",
+            "city": "univercity of calicut",
+            "state": "kerla",
+            "zip": "123456",
+            "cardNumber": "3283275963425745",
+            "expiry": "11/22",
+            "cvv": "333"
+          },
+          "payment": {
+            "cardNumber": "**** **** **** 5745",
+            "expiry": "11/22"
+          },
+          "status": "Completed",
+          "date": "2025-11-12T05:28:27.633Z"
+        }
+      ]
+    }
+  ],
+  "cars": [
+    {
+      "id": "1",
+      "name": "Tesla Model S ",
+      "brand": "Tesla ",
+      "price": "95000",
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1470&q=80",
+      "fuelType": "Electric"
+    },
+    {
+      "id": "2",
+      "name": "BMW M4",
+      "brand": "BMW",
+      "price": 72000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/176129/m4-competition-exterior-left-front-three-quarter.jpeg?isig=0&q=80",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "4",
+      "name": "Mercedes Benz C-Class",
+      "brand": "Mercedes",
+      "price": 68000,
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "image": "https://sureshdrives.com/blog/wp-content/uploads/2024/12/c300-mercedes-w206-1.jpg",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "5",
+      "name": "Lamborghini Huracán",
+      "brand": "Lamborghini",
+      "price": 210000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://nuvomagazine.com/wp-content/uploads/2018/09/Lamborghini-Huracan-Performante-Spyder-1.jpg",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "6",
+      "name": "Ferrari F8 Tributo",
+      "brand": "Ferrari",
+      "price": 240000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://www.charles-pozzi.fr/wp-content/uploads/cp_images//1701126000/photo/1479/1/2223_2.jpg",
+      "fuelType": "Electric"
+    },
+    {
+      "id": "7",
+      "name": "Porsche 911 Turbo S",
+      "brand": "Porsche",
+      "price": 190000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5JN4okH37ZqEsjFG-Sx6Cazlisl8XlDS3KQ&s",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "8",
+      "name": "McLaren 720S",
+      "brand": "McLaren",
+      "price": 280000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://mediacloud.carbuyer.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-image-full-desktop@1/v1642178335/carbuyer/2022/01/McLaren%20720S%20coupe-8.jpg",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "9",
+      "name": "Nissan GT-R",
+      "brand": "Nissan",
+      "price": 115000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://www.motoringresearch.com/wp-content/uploads/2024/03/001-2024-Nissan-GT-R-Editions.jpg",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "10",
+      "name": "Toyota Supra GR",
+      "brand": "Toyota",
+      "price": 65000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://yallamotor-production-assets.s3.ap-south-1.amazonaws.com/uploads/articles/da74b160-ac5a-4c9f-bdad-e793e97848e9.webp",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "11",
+      "name": "Chevrolet Corvette C8",
+      "brand": "Chevrolet",
+      "price": 98000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://img.autocarindia.com/Galleries/20190719101627_dea3d97d-c8-corvette-7.jpg?w=736&h=488&q=75&c=1",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "12",
+      "name": "Ford Mustang GT",
+      "brand": "Ford",
+      "price": 55000,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "image": "https://cdn.motor1.com/images/mgl/LRAQQ/s3/2019-ford-mustang-shelby-gt350.jpg",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "13",
+      "name": "Jaguar F-Type R",
+      "brand": "Jaguar",
+      "price": 125000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://www.carandbike.com/_next/image?url=https%3A%2F%2Fimages.carandbike.com%2Fcar-images%2Flarge%2Fjaguar%2Ff-type%2Fjaguar-f-type.jpg%3Fv%3D18&w=1600&q=75",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "14",
+      "name": "Aston Martin Vantage",
+      "brand": "Aston Martin",
+      "price": 150000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://news.dupontregistry.com/wp-content/uploads/2024/12/DSC06063-scaled.jpg",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "15",
+      "name": "Rolls-Royce Ghost",
+      "brand": "Rolls-Royce",
+      "price": 310000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://pictures.dealer.com/p/paulmillerrollsroyce/1779/9f8f8568314f62523197a081128c5cbbx.jpg?impolicy=resize&w=568",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "16",
+      "name": "Bentley Continental GT",
+      "brand": "Bentley",
+      "price": 250000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2025-bentley-continental-gt-106-677bfe089384c.jpg?crop=0.567xw:0.477xh;0.333xw,0.455xh&resize=1200:*",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "17",
+      "name": "Mazda MX-5 Miata",
+      "brand": "Mazda",
+      "price": 33000,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6bsu_ymy_Wu-Tnv8Qk39aAU0PSVIRR3TlAg&s",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "18",
+      "name": "Honda Civic Type R",
+      "brand": "Honda",
+      "price": 48000,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "image": "https://cimg1.ibsrv.net/ibimg/hgm/1920x1080-1/100/609/2017-honda-civic-sdn_100609665.jpg",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "19",
+      "name": "Kia Stinger GT",
+      "brand": "Kia",
+      "price": 52000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbzROcNpdk0C-9-2dhx0qwGPwYrD-iEddNQ&s",
+      "fuelType": "Electric"
+    },
+    {
+      "id": "20",
+      "name": "Hyundai Ioniq 6",
+      "brand": "Hyundai",
+      "price": 60000,
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_N4mKLstmwOSglS3Hf8jzYvgQV1nFHTAOMQ&s",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "21",
+      "name": "Lucid Air Dream Edition",
+      "brand": "Lucid",
+      "price": 169000,
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "image": "https://media.licdn.com/dms/image/sync/v2/C5627AQGF_s6vCxraqw/articleshare-shrink_800/articleshare-shrink_800/0/1746335522728?e=2147483647&v=beta&t=IroV_iGtm3omK6QJYRxAqKwvUPHUP4ctrLrcu8SMSy8",
+      "fuelType": "Electric"
+    },
+    {
+      "id": "22",
+      "name": "Rivian R1T",
+      "brand": "Rivian",
+      "price": 78000,
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzFjqSa2ZpqYIqfkPAu7qVQiPQLIMLXlGp_w&s",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "23",
+      "name": "Range Rover Sport",
+      "brand": "Land Rover",
+      "price": 120000,
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/122451/range-rover-sport-exterior-right-front-three-quarter-44.avif?isig=0&q=80",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "24",
+      "name": "Jeep Wrangler Rubicon",
+      "brand": "Jeep",
+      "price": 62000,
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "image": "https://media.ed.edmunds-media.com/jeep/wrangler/2025/oem/2025_jeep_wrangler_convertible-suv_rubicon-x_fq_oem_1_1600.jpg",
+      "fuelType": "Diesel"
+    },
+    {
+      "id": "25",
+      "name": "Volkswagen Golf R",
+      "brand": "Volkswagen",
+      "price": 47000,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2025-volkswagen-golf-r-103-68e3cbc38ffb5.jpg?crop=0.727xw:0.615xh;0.259xw,0.266xh&resize=1200:*",
+      "fuelType": "Petrol"
+    },
+    {
+      "id": "e94f",
+      "name": "Kia Carens",
+      "brand": "Kia",
+      "price": 15000,
+      "image": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carens/showroom/CarensPremium.jpg",
+      "fuelType": "Petrol",
+      "transmission": "Manual"
+    },
+    {
+      "id": "d11f",
+      "name": "Cadillac CT4-V Blackwing",
+      "brand": "Cadillac",
+      "price": 55000,
+      "image": "https://hips.hearstapps.com/hmg-prod/images/10best-2025-cadillac-ct4-v-blackwing-006-674611f92ffaf.jpg?crop=0.796xw:0.707xh;0.0986xw,0.293xh&resize=2048:*",
+      "fuelType": "Electric",
+      "transmission": "Automatic"
+    },
+    {
+      "id": "445f",
+      "name": "Fortuner",
+      "brand": "Toyota",
+      "price": 10000,
+      "image": "toyota",
+      "fuelType": "Diesel",
+      "transmission": "Automatic"
+    }
+  ]
+}
